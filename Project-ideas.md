@@ -9,7 +9,7 @@
 
 ##### Publishing tool
 * Like [np](https://github.com/sindresorhus/np)
-* But also automatic semantic versioning, like [elm-package](https://github.com/elm-lang/elm-package)
+* But also automatic semantic versioning, like [elm-package](https://github.com/elm-lang/elm-package) (a bit advanced, can be added later)
 * Lint for common errors
   * name different in bsconfig.json and package.json
   * installation instructions in readme incorrect
@@ -35,6 +35,7 @@
 
 ##### Showcase website - "Built with Reason"
 * like http://builtwithelm.co/
+* Great opportunity to try out [phenomic](https://redex.github.io/package/@phenomic/reason)
 
 ##### Coderwars for Reason (or Reason support on Coderwars, if that can be contributed?)
 * Programming challenges with automated "grading" (i.e. runs unit tests and such on your code and shows the result of those)
@@ -62,3 +63,9 @@
 * Quickly get an overview of the project structure, and immediately see where to start (the module(s) with no dependents)
 * Based on modules dependencies, optionally also function dependencies
 * Displayed right in the IDE (when editor is a browser, let's take full advantage of that)
+
+
+## Art
+
+##### Make swag, propaganda posters and other cool motivational things
+* Slogans: "Be Reasonable", "Buckle Up!"
