@@ -1,1 +1,1 @@
-Welcome to the meta wiki!
+[Project ideas](https://github.com/reasonml-community/meta/wiki/Project-ideas)
